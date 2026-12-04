@@ -1,0 +1,8 @@
+{
+    "status": "success",
+    "customer": {
+        "name": "Yogesh",
+        "email": "yogesh@example.com",
+        "plan": "Premium"
+    }
+}
